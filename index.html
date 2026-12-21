@@ -250,6 +250,7 @@
     <input type="email" name="email">
     <select name="area"><option>Finance &amp; accounting</option></select>
     <textarea name="details"></textarea>
+    <input type="checkbox" name="newsletter_consent" value="yes">
   </form>
   <form method='post' name='talent'>
     <input type="hidden" name="form-name" value="talent">
@@ -260,6 +261,7 @@
     <input type="text" name="specialty">
     <select name="experience"><option>0-2 years</option><option>3-5 years</option><option>6-9 years</option><option>10+ years</option></select>
     <input type="url" name="link">
+    <input type="checkbox" name="newsletter_consent" value="yes">
   </form>
 </div>
 
@@ -451,6 +453,7 @@
             </select>
           </div>
           <div class="field"><label>What do you need?</label><textarea name="details" placeholder="Role, seniority, tools, budget range, timeline"></textarea></div>
+          <div class="field" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="nl-hire" name="newsletter_consent" value="yes" style="width:auto;margin-top:3px"><label for="nl-hire" style="font-size:13px;line-height:1.4;text-transform:none;letter-spacing:0">I agree to receive occasional updates and news by email from Libertas People (a division of Grupo Libertas, Porto Alegre, Brazil). Optional. You can withdraw consent at any time via the unsubscribe link or by writing to hello@libertaspeople.com. See our <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</label></div>
           <button type="submit" class="btn btn-primary">Request candidates →</button>
           <div class="form-msg" data-msg="hire"><b>Got it.</b> We'll be in touch within one business day with next steps.</div>
           <p class="form-note">No spam, ever. Your details go straight to the Libertas team.</p>
@@ -483,6 +486,7 @@
             </select>
           </div>
           <div class="field"><label>LinkedIn or CV link</label><input type="url" name="link" placeholder="https://linkedin.com/in/…"></div>
+          <div class="field" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="nl-talent" name="newsletter_consent" value="yes" style="width:auto;margin-top:3px"><label for="nl-talent" style="font-size:13px;line-height:1.4;text-transform:none;letter-spacing:0">I agree to receive occasional updates and news by email from Libertas People (a division of Grupo Libertas, Porto Alegre, Brazil). Optional. You can withdraw consent at any time via the unsubscribe link or by writing to hello@libertaspeople.com. See our <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</label></div>
           <button type="submit" class="btn">Join the talent pool →</button>
           <div class="form-msg" data-msg="talent"><b>You're in.</b> We'll reach out when a role fits your profile.</div>
           <p class="form-note" style="color:var(--grey)">We'll only contact you about relevant roles.</p>
