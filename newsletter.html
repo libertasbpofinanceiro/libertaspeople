@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsletters | Libertas People</title>
+<meta name="description" content="Subscribe to the Libertas People newsletters: one for finance and accounting professionals in Latin America, one for companies hiring in the region.">
+<meta property="og:title" content="Libertas People Newsletters">
+<meta property="og:description" content="Pick your newsletter: for finance professionals in Latin America, or for companies hiring in the region.">
+<meta property="og:url" content="https://libertaspeople.com/newsletter">
+<style>
+  :root{--navy:#060b26;--navy-soft:#0d1533;--green:#93be48;--lime:#a0ca23;--teal:#0192aa;--grad:linear-gradient(90deg,#0192aa 0%,#93be48 55%,#a0ca23 100%)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--navy);color:#e9eef0;font:16px/1.6 Ubuntu,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:40px 24px 80px}
+  a{color:var(--lime)}
+  .back{display:inline-block;margin-bottom:24px;text-decoration:none}
+  h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 12px}
+  h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:#b9c4cc;max-width:640px;margin:0 0 36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .card{background:var(--navy-soft);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:28px}
+  .kicker{color:var(--lime);font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+  .card h2{margin:6px 0 8px;font-size:1.4rem}
+  .card p{color:#b9c4cc;margin:0 0 18px}
+  label{display:block;font-size:.9rem;margin-bottom:4px}
+  input[type=text],input[type=email]{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:#08102c;color:#fff;font:inherit;margin-bottom:14px}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:#b9c4cc;margin-bottom:16px}
+  .consent input{margin-top:4px}
+  button{width:100%;padding:14px 20px;border:0;border-radius:11px;background:var(--grad);color:var(--navy);font:inherit;font-weight:700;cursor:pointer}
+  .ok{display:none;background:rgba(147,190,72,.15);border:1px solid var(--green);border-radius:12px;padding:14px 18px;margin-bottom:24px}
+  .note{font-size:.8rem;color:#8fa3ab;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">&larr; libertaspeople.com</a>
+  <h1>Libertas People <span>newsletters</span></h1>
+  <p class="lead">Two short newsletters, one for each side of the table. Pick yours. No spam, and you can unsubscribe at any time.</p>
+
+  <div class="ok" id="ok"><b>Thank you, you're on the list.</b> We'll be in touch at the email you gave us.</div>
+
+  <div class="grid">
+    <section class="card" id="talent">
+      <span class="kicker">For professionals</span>
+      <h2>Talent newsletter</h2>
+      <p>Tips for finance and accounting professionals in Latin America who want to work with US and Canadian companies: interview English, US GAAP, tools and market insights.</p>
+      <form name="news-talent" method="POST" action="/newsletter?sent=1" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="news-talent">
+        <p style="display:none"><label>Don't fill this: <input name="bot-field"></label></p>
+        <label for="t-name">Your name</label>
+        <input type="text" id="t-name" name="name" required>
+        <label for="t-email">Email</label>
+        <input type="email" id="t-email" name="email" required>
+        <div class="consent"><input type="checkbox" id="t-c" name="consent" value="yes" required><label for="t-c" style="margin:0">I agree to receive the Libertas People talent newsletter. See the <a href="/privacy.html">Privacy Policy</a>.</label></div>
+        <button type="submit">Subscribe →</button>
+      </form>
+    </section>
+
+    <section class="card" id="companies">
+      <span class="kicker">For companies</span>
+      <h2>Hiring newsletter</h2>
+      <p>For US and Canadian teams hiring finance and accounting talent in Latin America: how remote hiring works, what to look for, and practical hiring tips.</p>
+      <form name="news-companies" method="POST" action="/newsletter?sent=1" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="news-companies">
+        <p style="display:none"><label>Don't fill this: <input name="bot-field"></label></p>
+        <label for="c-name">Your name</label>
+        <input type="text" id="c-name" name="name" required>
+        <label for="c-company">Company</label>
+        <input type="text" id="c-company" name="company">
+        <label for="c-email">Work email</label>
+        <input type="email" id="c-email" name="email" required>
+        <div class="consent"><input type="checkbox" id="c-c" name="consent" value="yes" required><label for="c-c" style="margin:0">I agree to receive the Libertas People hiring newsletter. See the <a href="/privacy.html">Privacy Policy</a>.</label></div>
+        <button type="submit">Subscribe →</button>
+      </form>
+    </section>
+  </div>
+  <p class="note">Questions? <a href="mailto:hello@libertaspeople.com">hello@libertaspeople.com</a></p>
+</main>
+<script>
+  if (location.search.indexOf('sent=1') > -1) document.getElementById('ok').style.display = 'block';
+</script>
+</body>
+</html>
